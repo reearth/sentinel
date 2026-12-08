@@ -58,7 +58,7 @@
   },
   "dependencies": {
     "idb": "^8.0.0",
-    "jose": "^5.0.0"
+    "jose": "^6.3.0"
   },
   "publishConfig": {
     "access": "public"
